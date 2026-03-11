@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NFT Marketplace</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f4f4f4; }
+    button { padding: 10px 20px; margin: 5px; cursor: pointer; background: #6c63ff; color: white; border: none; border-radius: 8px; }
+    input { padding: 8px; margin: 5px; width: 300px; border-radius: 6px; border: 1px solid #ccc; }
+    #status { margin-top: 20px; color: green; font-weight: bold; }
+    .section { background: white; padding: 20px; margin: 10px 0; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>🛒 NFT Marketplace</h1>
+
+  <div class="section">
+    <h2>Wallet</h2>
+    <button onclick="connectWallet()">Connect MetaMask</button>
+    <p id="walletAddress">Not connected</p>
+  </div>
+
+  <div class="section">
+    <h2>Mint NFT</h2>
+    <input id="mintURI" placeholder="Enter IPFS metadata URI" />
+    <button onclick="mintNFT()">Mint NFT</button>
+  </div>
+
+  <div class="section">
+    <h2>List NFT for Sale</h2>
+    <input id="listTokenId" placeholder="Token ID" />
+    <input id="listPrice" placeholder="Price in ETH" />
+    <button onclick="listNFT()">List NFT</button>
+  </div>
+
+  <div class="section">
+    <h2>Buy NFT</h2>
+    <input id="buyTokenId" placeholder="Token ID" />
+    <input id="buyPrice" placeholder="Price in ETH" />
+    <button onclick="buyNFT()">Buy NFT</button>
+  </div>
+
+  <p id="status"></p>
+
+  <script src="app.js"></script>
+</body>
+</html>

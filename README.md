@@ -110,7 +110,7 @@ module.exports = {
 
 ### Step 7 — Compile the contracts
 ```bash
-npx hardhat compile
+npx hardhat compilation 
 ```
 > You should see: `Compiled 2 Solidity files successfully ✅`
 
